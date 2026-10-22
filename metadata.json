@@ -1,0 +1,6 @@
+{
+  "name": "Oasis Psychology Creations",
+  "description": "Where Psychology Meets Innovation — Comprehensive platform for mental health training, supervision, research, sensory innovation, wellness circles, and publications by Dr. Yosra Morsy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
