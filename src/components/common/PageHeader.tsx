@@ -47,32 +47,6 @@ export const PageHeader: React.FC<PageHeaderProps> = ({
               {title}
             </span>
           </nav>
-
-          {/* Shareable Page URL Button */}
-          <div className="flex items-center gap-2">
-            <button
-              onClick={handleCopy}
-              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-200 hover:border-[#9c441a] hover:text-[#9c441a] dark:hover:border-[#c87042] transition-all shadow-xs cursor-pointer"
-              title={isArabic ? 'نسخ الرابط المباشر لهذه الصفحة' : 'Copy direct link to this page'}
-            >
-              {copied ? (
-                <>
-                  <Check className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400" />
-                  <span className="text-emerald-700 dark:text-emerald-400 font-bold">
-                    {isArabic ? 'تم نسخ الرابط!' : 'Link Copied!'}
-                  </span>
-                </>
-              ) : (
-                <>
-                  <Link2 className="w-3.5 h-3.5" />
-                  <span>#{pageId}</span>
-                  <span className="text-[11px] text-slate-600 dark:text-slate-400 ml-1 font-medium">
-                    ({isArabic ? 'نسخ الرابط' : 'Copy Link'})
-                  </span>
-                </>
-              )}
-            </button>
-          </div>
         </div>
 
         {/* Title, Category Badge, and Subtitle */}
